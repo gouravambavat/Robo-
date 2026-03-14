@@ -17,4 +17,4 @@ Orders are sent to: samaysahu900@gmail.com
 ## 🔗 Instagram
 https://www.instagram.com/ro.bo_tech_zone
 
-## 👨‍💻 Made by Mr. Gourva
+## 👨‍💻 Made by Mr. Gourav
